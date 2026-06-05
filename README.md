@@ -4,27 +4,30 @@
 
 Fullstack developer with 6+ years of experience building web, mobile, and backend applications. I started working professionally during my second year of Computer Engineering at Izmir Institute of Technology and have been building across the full stack ever since — from mobile UIs to backend APIs and cloud infrastructure.
 
-Particularly strong in **React**, **React Native**, and **TypeScript**. Currently exploring on-device AI/LLM inference in mobile apps.
+Particularly strong in **React**, **React Native**, **TypeScript**, and **Java**. Currently exploring on-device AI/LLM inference in mobile apps.
 
----
 
 ## Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.demolab.com?user=mtyldz&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=mtyldz&theme=react&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mtyldz&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mtyldz&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtyldz&layout=compact&hide_border=true&langs_count=8&hide=html,css" alt="Top Languages" />
+  <img src="https://github-readme-stats-eta-nine-66.vercel.app/api/top-langs/?username=mtyldz&layout=compact&hide_border=true&langs_count=8&hide=html,css&count_private=true&theme=react" alt="Top Languages" />
 </p>
 
 ---
 
 ## Tech Stack
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
 **Languages**
 
@@ -45,6 +48,9 @@ Particularly strong in **React**, **React Native**, and **TypeScript**. Currentl
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
+</td>
+<td width="50%" valign="top">
+
 **Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -62,6 +68,10 @@ Particularly strong in **React**, **React Native**, and **TypeScript**. Currentl
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 ---
 
