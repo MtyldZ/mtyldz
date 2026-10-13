@@ -56,17 +56,20 @@ Particularly strong in **React**, **React Native**, **TypeScript**, and **Java**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 
 **Databases**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 
 **Cloud & Infrastructure**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-9B1FD6?style=flat-square&logo=testcontainers&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 </td>
@@ -77,7 +80,7 @@ Particularly strong in **React**, **React Native**, **TypeScript**, and **Java**
 
 ## Featured Projects
 
-### [Oris](https://github.com/mtyldz) — Hands-Free Mobile App for Sterile Environments *(2025 – present)*
+### [Oris](https://github.com/mtyldz) — Hands-Free Mobile App for Sterile Environments *(2026)*
 
 A cross-platform mobile application designed for environments where touch interaction isn't possible. Users interact entirely via voice commands, with on-device speech recognition and a local LLM parsing commands — no internet dependency required.
 
@@ -86,6 +89,18 @@ A cross-platform mobile application designed for environments where touch intera
 - Biometric re-authentication, encrypted local storage, session timeouts
 
 `React Native` `Expo` `TypeScript` `Firebase` `BLE` `llama.rn` `Raspberry Pi` `Zustand`
+
+---
+
+### [Event-Driven Order Platform](https://github.com/MtyldZ/event-driven-order-platform) — Kafka Microservices with an AI Debugging Agent *(2026)*
+
+Order-processing system built from three Spring Boot microservices that cooperate through Kafka using a choreography-based saga, with compensating actions on failure. Built as a hands-on learning project, including experiments where the system was deliberately broken to study failure modes.
+
+- Per-service PostgreSQL with Flyway, Redis cache-aside, dead-letter topics, and Resilience4j (retry, circuit breaker, fallback)
+- Integration tests against real Kafka, Postgres and Redis using Testcontainers, with CI on GitHub Actions
+- TypeScript MCP server that lets an AI agent answer "why is this order stuck?" against live REST and Kafka data (read-only)
+
+`Java 21` `Spring Boot` `Kafka` `PostgreSQL` `Redis` `Resilience4j` `Testcontainers` `Docker` `TypeScript` `MCP`
 
 ---
 
